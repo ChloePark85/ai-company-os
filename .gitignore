@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# n8n / database / local runtime
+data/
+local-data/*
+!local-data/.keepdir/
+!local-data/.keepdir/.gitkeep
+backups/
+*.sqlite
+*.db
+
+# Secrets
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+tokens/
+
+# Logs
+*.log
+logs/private/*
+!logs/private/.gitkeep

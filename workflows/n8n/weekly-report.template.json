@@ -1,0 +1,7 @@
+{
+  "name": "Weekly Report",
+  "description": "Template placeholder. Build this in n8n and export a sanitized version.",
+  "nodes": [],
+  "connections": {},
+  "notes": "Do not include credentials or private webhook URLs."
+}
